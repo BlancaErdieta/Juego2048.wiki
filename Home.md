@@ -7,3 +7,4 @@ Fecha:25/01/2020
 Curso:2019/2020
 ***
 Contenido de la Wiki del juego 2048
+[Manual de usuario.](https://github.com/BlancaErdieta/Juego2048/wiki/Manual-de-usuario)
